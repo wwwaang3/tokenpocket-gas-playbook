@@ -1,0 +1,7 @@
+.DS_Store
+src/audio_bed.wav
+src/verify_frames/
+src/captions/
+src/html/
+__pycache__/
+*.pyc
